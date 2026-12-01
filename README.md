@@ -1,1 +1,2 @@
-# Mi-Copia-de-Pr-ctica-Tabla-de-s-mbolos
+# Clemente_Pecina_PSDB2_maquinas_de_Pila_y_ambitos_de_Tabla_de_Simbolos
+
